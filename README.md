@@ -1,6 +1,6 @@
 # kb-delta-sync
 
-Python 3.11 collects 30 pinned Help Center articles through Zendesk and syncs Markdown to Gemini File Search. See [article IDs](article_ids.json) and the [manifest](data/manifest.json). Each file starts with an absolute `Article URL:` and a `Base URL:`. Relative and external link targets are preserved as authored.
+Python 3.11 syncs Markdown from Zendesk Help Center to Gemini File Search. The corpus combines [pinned article IDs](article_ids.json) with up to 60 published articles most recently updated. See the [manifest](data/manifest.json). Each file starts with an absolute `Article URL:` and a `Base URL:`. Relative and external link targets are preserved as authored.
 
 ## Setup and run
 
@@ -19,7 +19,7 @@ docker run --rm --env-file .env kb-delta-sync
 
 ## Synchronization
 
-Every run compares Markdown SHA-256 against remote document metadata keyed by article ID. An edit is indexed and verified active before the previous version is deleted. An unavailable source article counts as failed and its remote copy is retained. The job logs added, updated, skipped and failed counts and exits nonzero on failure.
+Every run compares Markdown SHA-256 against remote document metadata keyed by article ID. An edit is indexed and verified active before the previous version is deleted. An unavailable source article counts as failed and its remote copy is retained. An unpinned older article outside the top 60 is left untouched in the store, and an edit refreshes its `updated_at` so it can re-enter the top 60. The job logs added, updated, skipped and failed counts and exits nonzero on failure.
 
 File Search uses 500 whitespace tokens per chunk with up to 50 overlap. The upload and document APIs do not expose the embedded chunk count. The log estimates it by sliding a 500-word window in 450-word steps over the source Markdown before API preprocessing. [Google File Search API](https://aistudio.google.com/api-reference/file-search/file-search-stores/upload-to-file-search-store)
 

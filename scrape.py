@@ -1,4 +1,4 @@
-"""Fetch the pinned OptiSigns Help Center articles and normalize them as Markdown."""
+"""Fetch pinned and recently updated OptiSigns Help Center articles and normalize them as Markdown."""
 
 from dataclasses import dataclass
 from hashlib import sha256
@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 from tempfile import NamedTemporaryFile
 import time
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 
 from bs4 import BeautifulSoup
 from markdownify import markdownify
@@ -24,6 +24,8 @@ DATA_DIR = ROOT / "data"
 ARTICLES_DIR = DATA_DIR / "articles"
 MANIFEST_FILE = DATA_DIR / "manifest.json"
 REQUEST_INTERVAL_SECONDS = 0.35
+RECENT_ARTICLE_LIMIT = 60
+ARTICLES_ENDPOINT = f"{BASE_URL}/api/v2/help_center/en-us/articles.json"
 
 
 @dataclass(frozen=True)
@@ -108,37 +110,75 @@ def make_session() -> requests.Session:
     return session
 
 
+def list_recent_articles(session: requests.Session) -> dict[int, dict]:
+    params = {"per_page": 100, "sort_by": "updated_at", "sort_order": "desc"}
+    url = ARTICLES_ENDPOINT
+    seen_pages = set()
+    articles = {}
+    while url:
+        if url in seen_pages:
+            raise ValueError("Zendesk article pagination repeated a page URL.")
+        seen_pages.add(url)
+        response = session.get(url, params=params, timeout=(5, 30))
+        response.raise_for_status()
+        page = response.json()
+        if not isinstance(page, dict) or not isinstance(page.get("articles"), list):
+            raise ValueError("Zendesk list response did not contain an articles array.")
+        for source in page["articles"]:
+            if not source.get("draft"):
+                articles.setdefault(source["id"], source)
+                if len(articles) == RECENT_ARTICLE_LIMIT:
+                    return articles
+        next_page = page.get("next_page")
+        if not next_page:
+            break
+        url = urljoin(url, next_page)
+        params = None
+        time.sleep(REQUEST_INTERVAL_SECONDS)
+    return articles
+
+
+def article_from_payload(article_id: int, source: dict) -> Article:
+    title = source["title"]
+    url = source["html_url"]
+    body = html_to_markdown(source["body"])
+    if (source["id"] != article_id or source.get("draft") or not body
+            or not url.startswith(f"{BASE_URL}/")):
+        raise ValueError(f"Unexpected, draft or empty article returned for {article_id}")
+    markdown = f"Article URL: {url}\nBase URL: {BASE_URL}\n\n# {title}\n\n{body}\n"
+    return Article(article_id, title, url, source["updated_at"],
+                   article_slug(url, article_id), markdown)
+
+
 def fetch_article(article_id: int, session: requests.Session) -> Article:
     response = session.get(
         f"{BASE_URL}/api/v2/help_center/en-us/articles/{article_id}.json",
         timeout=(5, 30),
     )
     response.raise_for_status()
-    source = response.json()["article"]
-    title = source["title"]
-    url = source["html_url"]
-    body = html_to_markdown(source["body"])
-    if source["id"] != article_id or not body or not url.startswith(f"{BASE_URL}/"):
-        raise ValueError(f"Unexpected or empty article returned for {article_id}")
-    markdown = f"Article URL: {url}\nBase URL: {BASE_URL}\n\n# {title}\n\n{body}\n"
-    return Article(article_id, title, url, source["updated_at"],
-                   article_slug(url, article_id), markdown)
+    return article_from_payload(article_id, response.json()["article"])
 
 
 def scrape_corpus() -> tuple[list[tuple[Article, Path]], int]:
-    article_ids = json.loads(ARTICLE_IDS_FILE.read_text(encoding="utf-8"))
-    if (len(article_ids) < 30 or len(article_ids) != len(set(article_ids))
-            or YOUTUBE_ARTICLE_ID not in article_ids):
-        raise ValueError("article_ids.json must contain at least 30 unique IDs, including YouTube.")
+    pinned_ids = json.loads(ARTICLE_IDS_FILE.read_text(encoding="utf-8"))
+    if not isinstance(pinned_ids, list) or any(type(article_id) is not int for article_id in pinned_ids):
+        raise ValueError("article_ids.json must contain an array of integer article IDs.")
 
     articles = []
     failed = 0
     with make_session() as session:
-        for index, article_id in enumerate(article_ids):
-            if index:
-                time.sleep(REQUEST_INTERVAL_SECONDS)
+        recent = list_recent_articles(session)
+        # Preserve the authored pin order and make the remaining order independent of timestamps.
+        article_ids = list(dict.fromkeys(pinned_ids + sorted(recent)))
+        if len(article_ids) < 30 or YOUTUBE_ARTICLE_ID not in article_ids:
+            raise ValueError("The combined article selection must have at least 30 unique IDs, including YouTube.")
+        for article_id in article_ids:
             try:
-                article = fetch_article(article_id, session)
+                if article_id in recent:
+                    article = article_from_payload(article_id, recent[article_id])
+                else:
+                    time.sleep(REQUEST_INTERVAL_SECONDS)
+                    article = fetch_article(article_id, session)
                 path = article.write()
                 for old_file in ARTICLES_DIR.glob(f"{article_id}-*.md"):
                     if old_file != path:

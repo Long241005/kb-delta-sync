@@ -1,3 +1,4 @@
+from dataclasses import replace
 from pathlib import Path
 
 from google.genai import types
@@ -93,3 +94,20 @@ def test_index_uses_metadata_or_recovers_id_and_hash_from_display_name():
     assert index_documents([by_metadata, by_display, unrelated]) == {
         123: [(by_metadata, ARTICLE.content_hash), (by_display, ARTICLE.content_hash[:20])]
     }
+
+
+def test_changed_hash_from_store_metadata_is_updated():
+    old_hash = replace(ARTICLE, markdown="Original content").content_hash
+    current = types.Document(
+        name="old", state="STATE_ACTIVE", custom_metadata=[
+            types.CustomMetadata(key="article_id", string_value=str(ARTICLE.article_id)),
+            types.CustomMetadata(key="sha256", string_value=old_hash),
+        ]
+    )
+    store = Store()
+    counts = SyncCounts()
+
+    sync_article(store, ARTICLE, FILE, index_documents([current])[ARTICLE.article_id], counts)
+
+    assert counts == SyncCounts(updated=1, uploaded=1, estimated_chunks=1)
+    assert store.calls == [("upload", ARTICLE.article_id, FILE), ("active", "new"), ("delete", "old")]

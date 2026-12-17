@@ -238,5 +238,429 @@
     "updated_at": "2026-11-25T18:06:30Z",
     "sha256": "6a34cec5e7954c44568ff3620e1e3a8c2bbb69e08887a9ce103d1133c5262014",
     "file": "articles/1500002131621-how-to-use-youtube-live-with-optisigns.md"
+  },
+  {
+    "article_id": 360016174554,
+    "title": "How to Set Up and Manage OptiSigns on Amazon FireTV and Firesticks",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360016174554-How-to-Set-Up-and-Manage-OptiSigns-on-Amazon-FireTV-and-Firesticks",
+    "updated_at": "2026-12-09T17:39:58Z",
+    "sha256": "b96601b27d85dc0a8fa80c8a209ab1cd6ec00c9502e0854cc1665918c8283073",
+    "file": "articles/360016174554-how-to-set-up-and-manage-optisigns-on-amazon-firetv-and-firesticks.md"
+  },
+  {
+    "article_id": 360016376793,
+    "title": "What happen if internet connection is lost?",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360016376793-What-happen-if-internet-connection-is-lost",
+    "updated_at": "2026-12-10T14:31:15Z",
+    "sha256": "c3d2a06ffe7920d31f9f841cf8c98d3c032efc0d166b81d6ea9b48c96f37bb00",
+    "file": "articles/360016376793-what-happen-if-internet-connection-is-lost.md"
+  },
+  {
+    "article_id": 360016388733,
+    "title": "How to Use the Instagram App",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360016388733-How-to-Use-the-Instagram-App",
+    "updated_at": "2026-12-15T18:58:45Z",
+    "sha256": "6971ba41d81d7a405a85784866d8f299012ef17f0249da09947c51cf581cf3e3",
+    "file": "articles/360016388733-how-to-use-the-instagram-app.md"
+  },
+  {
+    "article_id": 360021855653,
+    "title": "What hardware and devices are supported?",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported",
+    "updated_at": "2026-12-07T17:10:39Z",
+    "sha256": "bf289e41f4e67e18b03e26f4d7b1a4ecd90567eb74b068d550f0f28254ac271c",
+    "file": "articles/360021855653-what-hardware-and-devices-are-supported.md"
+  },
+  {
+    "article_id": 360025661053,
+    "title": "How Can I Remove/Delete Uploaded Files or Assets?",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360025661053-How-Can-I-Remove-Delete-Uploaded-Files-or-Assets",
+    "updated_at": "2026-12-07T23:07:06Z",
+    "sha256": "7aa1d88d22e25882271869f29be02a9d6e6063ee395434b4b0d7dcba7c867b1b",
+    "file": "articles/360025661053-how-can-i-remove-delete-uploaded-files-or-assets.md"
+  },
+  {
+    "article_id": 360037391854,
+    "title": "How to Display Content From Websites That Require a Login",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360037391854-How-to-Display-Content-From-Websites-That-Require-a-Login",
+    "updated_at": "2026-12-10T17:55:16Z",
+    "sha256": "f6431e6e5a9d4fad9adb95a38d17b4041359798fa9f06e566539dcce41ce0358",
+    "file": "articles/360037391854-how-to-display-content-from-websites-that-require-a-login.md"
+  },
+  {
+    "article_id": 360037965133,
+    "title": "How to Use RSS feeds with OptiSigns",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360037965133-How-to-Use-RSS-feeds-with-OptiSigns",
+    "updated_at": "2026-12-15T15:54:46Z",
+    "sha256": "bd86c56dbee1854859fc5247212be5a4d04ace057157638878d7088aea188b05",
+    "file": "articles/360037965133-how-to-use-rss-feeds-with-optisigns.md"
+  },
+  {
+    "article_id": 360041222994,
+    "title": "How to Use the CountUp App",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360041222994-How-to-Use-the-CountUp-App",
+    "updated_at": "2026-12-15T17:44:20Z",
+    "sha256": "57168db7541061e524ba60af6092567612e867dd68afd208bb584b8e88824ac6",
+    "file": "articles/360041222994-how-to-use-the-countup-app.md"
+  },
+  {
+    "article_id": 360041638433,
+    "title": "How to Use the CountDown App",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360041638433-How-to-Use-the-CountDown-App",
+    "updated_at": "2026-12-15T17:44:30Z",
+    "sha256": "2d899f278cec7f6482e2333098b986dae4c39e73d355e0232fcc76e416ef168c",
+    "file": "articles/360041638433-how-to-use-the-countdown-app.md"
+  },
+  {
+    "article_id": 360042143333,
+    "title": "Roku Release Notes & Limitation",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360042143333-Roku-Release-Notes-Limitation",
+    "updated_at": "2026-12-10T12:26:44Z",
+    "sha256": "aa9c9d7c40045af471fcae88c9648c24b53cd7bd72ff8a57ce6cc91e503b03d8",
+    "file": "articles/360042143333-roku-release-notes-limitation.md"
+  },
+  {
+    "article_id": 360044614514,
+    "title": "There's no sounds output for my Raspberry Pi",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360044614514-There-s-no-sounds-output-for-my-Raspberry-Pi",
+    "updated_at": "2026-12-15T17:52:07Z",
+    "sha256": "8320387a69aa76f20183278cc62da5301fbb8f290ccf508355f510642f3778e0",
+    "file": "articles/360044614514-there-s-no-sounds-output-for-my-raspberry-pi.md"
+  },
+  {
+    "article_id": 360047275934,
+    "title": "Whitelist OptiSigns IP Addresses & Ports",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360047275934-Whitelist-OptiSigns-IP-Addresses-Ports",
+    "updated_at": "2026-12-15T15:58:53Z",
+    "sha256": "f1548f033c1e59a4f8d375ed3e330dea51d14a64ee957a8b1d2a27cf1cf85658",
+    "file": "articles/360047275934-whitelist-optisigns-ip-addresses-ports.md"
+  },
+  {
+    "article_id": 360048914673,
+    "title": "Edit Screen: What Does Each Option Do?",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-Does-Each-Option-Do",
+    "updated_at": "2026-12-10T21:10:18Z",
+    "sha256": "4e0b85f1853188700e3390631e39504191ce304488b3f7a6bd0c158cb3e650f3",
+    "file": "articles/360048914673-edit-screen-what-does-each-option-do.md"
+  },
+  {
+    "article_id": 360049156234,
+    "title": "How to Use the Currency Exchange App",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360049156234-How-to-Use-the-Currency-Exchange-App",
+    "updated_at": "2026-12-16T16:48:32Z",
+    "sha256": "f59807f1bb49e011b93babd7c0fa9e7d0df957fd18ab37f707ac5cb3fd4144ef",
+    "file": "articles/360049156234-how-to-use-the-currency-exchange-app.md"
+  },
+  {
+    "article_id": 360049919933,
+    "title": "How to Use the Crypto Index & Crypto Exchange App",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360049919933-How-to-Use-the-Crypto-Index-Crypto-Exchange-App",
+    "updated_at": "2026-12-16T16:51:28Z",
+    "sha256": "0a65ad7f6acbc6eb4b1d2edacfb9bfc6fcb20ca855c830681300f75434c07235",
+    "file": "articles/360049919933-how-to-use-the-crypto-index-crypto-exchange-app.md"
+  },
+  {
+    "article_id": 360055486554,
+    "title": "Remotely Control and Command OptiSigns Devices",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices",
+    "updated_at": "2026-12-07T21:34:27Z",
+    "sha256": "e845559755f2a56d0f7316fc11aebc3896884b4e7a3686e219b66ac32ad20869",
+    "file": "articles/360055486554-remotely-control-and-command-optisigns-devices.md"
+  },
+  {
+    "article_id": 360056356414,
+    "title": "How to use Scrolling Website App",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360056356414-How-to-use-Scrolling-Website-App",
+    "updated_at": "2026-12-16T16:50:06Z",
+    "sha256": "78e7d7f00334f58cfe9bfe9de3c8171daeac9af5598616055549283a3fb4d395",
+    "file": "articles/360056356414-how-to-use-scrolling-website-app.md"
+  },
+  {
+    "article_id": 360058259834,
+    "title": "Audience Intelligence (AI Camera) FAQs",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360058259834-Audience-Intelligence-AI-Camera-FAQs",
+    "updated_at": "2026-12-15T17:47:09Z",
+    "sha256": "867d27cf8b4928223679f2194273f4ff6fbce2069fa987b8df6ab3e6f39b9a32",
+    "file": "articles/360058259834-audience-intelligence-ai-camera-faqs.md"
+  },
+  {
+    "article_id": 1500000493782,
+    "title": "Billing: Changing Plans or Screen Counts",
+    "url": "https://support.optisigns.com/hc/en-us/articles/1500000493782-Billing-Changing-Plans-or-Screen-Counts",
+    "updated_at": "2026-12-07T21:28:22Z",
+    "sha256": "8938db642b991cdf557dc5afb8145d64746c0cd630fcf4602ddc99ce7ccd27ca",
+    "file": "articles/1500000493782-billing-changing-plans-or-screen-counts.md"
+  },
+  {
+    "article_id": 1500002042241,
+    "title": "How to use HDMI & Other Video Input Sources in with OptiSigns",
+    "url": "https://support.optisigns.com/hc/en-us/articles/1500002042241-How-to-use-HDMI-Other-Video-Input-Sources-in-with-OptiSigns",
+    "updated_at": "2026-12-09T17:31:29Z",
+    "sha256": "c6a58e59f18a41962d03cdca2ac6a6f5976e2ae48ca2fa87765e2fc2359e0820",
+    "file": "articles/1500002042241-how-to-use-hdmi-other-video-input-sources-in-with-optisigns.md"
+  },
+  {
+    "article_id": 1500002383502,
+    "title": "How to install OptiSigns as Screensaver on Roku",
+    "url": "https://support.optisigns.com/hc/en-us/articles/1500002383502-How-to-install-OptiSigns-as-Screensaver-on-Roku",
+    "updated_at": "2026-12-10T17:19:36Z",
+    "sha256": "a7a9b3175b7e757f95863c15be8900eaa7361ad6d1d31659d156508fb2c0944f",
+    "file": "articles/1500002383502-how-to-install-optisigns-as-screensaver-on-roku.md"
+  },
+  {
+    "article_id": 1500009382101,
+    "title": "Install/Update OptiSigns player on RPi via script",
+    "url": "https://support.optisigns.com/hc/en-us/articles/1500009382101-Install-Update-OptiSigns-player-on-RPi-via-script",
+    "updated_at": "2026-12-15T17:51:47Z",
+    "sha256": "6ef053e2020ee119697eb5a1d30818fbc4e3854789e79ffd42d8ccd9369d9c38",
+    "file": "articles/1500009382101-install-update-optisigns-player-on-rpi-via-script.md"
+  },
+  {
+    "article_id": 1500012522362,
+    "title": "How to Use the Web Scripting App",
+    "url": "https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-Use-the-Web-Scripting-App",
+    "updated_at": "2026-12-09T16:45:04Z",
+    "sha256": "b2326ec90bfb250c051aae393b7b3792b51f579db8b43ce5bd67d6cbb1a48210",
+    "file": "articles/1500012522362-how-to-use-the-web-scripting-app.md"
+  },
+  {
+    "article_id": 6604468198291,
+    "title": "How to Use the CAP Alert App",
+    "url": "https://support.optisigns.com/hc/en-us/articles/6604468198291-How-to-Use-the-CAP-Alert-App",
+    "updated_at": "2026-12-15T17:41:34Z",
+    "sha256": "fcc7b04301f4e0567d18132d4a267200049c9771adcc70cc0d91c73e2a6f071f",
+    "file": "articles/6604468198291-how-to-use-the-cap-alert-app.md"
+  },
+  {
+    "article_id": 8098889840531,
+    "title": "How to Use RTSP Streams on OptiSigns Devices",
+    "url": "https://support.optisigns.com/hc/en-us/articles/8098889840531-How-to-Use-RTSP-Streams-on-OptiSigns-Devices",
+    "updated_at": "2026-12-09T17:44:19Z",
+    "sha256": "9806b2644ff84a046747864e5f033ab27b6482f2d881b115064fb245699f713c",
+    "file": "articles/8098889840531-how-to-use-rtsp-streams-on-optisigns-devices.md"
+  },
+  {
+    "article_id": 10259143299219,
+    "title": "How to Use the Website Screenshot app",
+    "url": "https://support.optisigns.com/hc/en-us/articles/10259143299219-How-to-Use-the-Website-Screenshot-app",
+    "updated_at": "2026-12-16T16:44:38Z",
+    "sha256": "d79191b143d1c106c4cf406d64524d93613556fe99af54aec452213d47224b46",
+    "file": "articles/10259143299219-how-to-use-the-website-screenshot-app.md"
+  },
+  {
+    "article_id": 11784310183571,
+    "title": "How to Use the Waitwhile App",
+    "url": "https://support.optisigns.com/hc/en-us/articles/11784310183571-How-to-Use-the-Waitwhile-App",
+    "updated_at": "2026-12-16T16:51:43Z",
+    "sha256": "8c8e9eb5cbd9dd6602cccfc3d326294c0b1ed1ecdef7127b843dca15c7909bdc",
+    "file": "articles/11784310183571-how-to-use-the-waitwhile-app.md"
+  },
+  {
+    "article_id": 13097501958291,
+    "title": "OptiSigns IoT Sensor Add-on - Quick Start",
+    "url": "https://support.optisigns.com/hc/en-us/articles/13097501958291-OptiSigns-IoT-Sensor-Add-on-Quick-Start",
+    "updated_at": "2026-12-15T17:20:40Z",
+    "sha256": "42ce2c50303a4b39b140b3f4fea4c1e0f2d46bd8730ae19d66565f4d2c8aee8f",
+    "file": "articles/13097501958291-optisigns-iot-sensor-add-on-quick-start.md"
+  },
+  {
+    "article_id": 16364134190355,
+    "title": "How to use Streaming App with OptiSigns",
+    "url": "https://support.optisigns.com/hc/en-us/articles/16364134190355-How-to-use-Streaming-App-with-OptiSigns",
+    "updated_at": "2026-12-08T23:04:56Z",
+    "sha256": "b70cb01177efbb088775c977fb075a8f2d55808aa01a22d5c9804eb25af0d727",
+    "file": "articles/16364134190355-how-to-use-streaming-app-with-optisigns.md"
+  },
+  {
+    "article_id": 17129313173395,
+    "title": "Billing for Multiple Locations: Sub-Accounts and Team Billing",
+    "url": "https://support.optisigns.com/hc/en-us/articles/17129313173395-Billing-for-Multiple-Locations-Sub-Accounts-and-Team-Billing",
+    "updated_at": "2026-12-07T18:55:03Z",
+    "sha256": "fddcaa8b444338884b2ce0abc6078d5935c0d05fc3bd1db039cf4505b5e92ed0",
+    "file": "articles/17129313173395-billing-for-multiple-locations-sub-accounts-and-team-billing.md"
+  },
+  {
+    "article_id": 17639078588691,
+    "title": "Cancel, Pause or Downgrade Your Subscription",
+    "url": "https://support.optisigns.com/hc/en-us/articles/17639078588691-Cancel-Pause-or-Downgrade-Your-Subscription",
+    "updated_at": "2026-12-08T23:28:29Z",
+    "sha256": "08e5ae93c3874533ac67acdb5a6f9362b413c66411cb813a2b356b2239f7f41d",
+    "file": "articles/17639078588691-cancel-pause-or-downgrade-your-subscription.md"
+  },
+  {
+    "article_id": 20153471319187,
+    "title": "External Storage on OptiSigns Devices",
+    "url": "https://support.optisigns.com/hc/en-us/articles/20153471319187-External-Storage-on-OptiSigns-Devices",
+    "updated_at": "2026-12-15T20:48:59Z",
+    "sha256": "249ea1d06a7cd8991638504d036e86063161ebf895084a36c2993c5c7fe64225",
+    "file": "articles/20153471319187-external-storage-on-optisigns-devices.md"
+  },
+  {
+    "article_id": 20428606424723,
+    "title": "How to Use Coordinate-Based Positioning and Sizing of Elements in OptiSigns' Designer",
+    "url": "https://support.optisigns.com/hc/en-us/articles/20428606424723-How-to-Use-Coordinate-Based-Positioning-and-Sizing-of-Elements-in-OptiSigns-Designer",
+    "updated_at": "2026-12-15T17:20:08Z",
+    "sha256": "8acc487f82484137574d4a9501b4e5e842daf30d823307e07001144c521ed9ff",
+    "file": "articles/20428606424723-how-to-use-coordinate-based-positioning-and-sizing-of-elements-in-optisigns-designer.md"
+  },
+  {
+    "article_id": 22875592994195,
+    "title": "How to Integrate API and Publish API Data via OptiSync",
+    "url": "https://support.optisigns.com/hc/en-us/articles/22875592994195-How-to-Integrate-API-and-Publish-API-Data-via-OptiSync",
+    "updated_at": "2026-12-15T15:54:47Z",
+    "sha256": "29cc31fd95f09abd0369f9e6a7732d1943c8e69fda1f9d2a8bcb1b57a8799f60",
+    "file": "articles/22875592994195-how-to-integrate-api-and-publish-api-data-via-optisync.md"
+  },
+  {
+    "article_id": 25127398699667,
+    "title": "How to add a QR Code in designs using OptiSigns’ Designer",
+    "url": "https://support.optisigns.com/hc/en-us/articles/25127398699667-How-to-add-a-QR-Code-in-designs-using-OptiSigns-Designer",
+    "updated_at": "2026-12-15T17:57:59Z",
+    "sha256": "99627bc47eb14437319f80f2e41a49a61321052e612963b87faf89174d3f588e",
+    "file": "articles/25127398699667-how-to-add-a-qr-code-in-designs-using-optisigns-designer.md"
+  },
+  {
+    "article_id": 27463953562899,
+    "title": "Amazon TV / FireStick Troubleshooting Guide",
+    "url": "https://support.optisigns.com/hc/en-us/articles/27463953562899-Amazon-TV-FireStick-Troubleshooting-Guide",
+    "updated_at": "2026-12-10T17:44:41Z",
+    "sha256": "7d539c32796075200dfc50d29fc7bc59874d858a5424620e9039747dec98e667",
+    "file": "articles/27463953562899-amazon-tv-firestick-troubleshooting-guide.md"
+  },
+  {
+    "article_id": 28026588373139,
+    "title": "How to Fix the Scaling Issue on OptiSigns Android Devices",
+    "url": "https://support.optisigns.com/hc/en-us/articles/28026588373139-How-to-Fix-the-Scaling-Issue-on-OptiSigns-Android-Devices",
+    "updated_at": "2026-12-09T17:33:15Z",
+    "sha256": "1c443da99f35ebf7eb79ef3428896245c5a2884c43c86a0d1f846bddf8036079",
+    "file": "articles/28026588373139-how-to-fix-the-scaling-issue-on-optisigns-android-devices.md"
+  },
+  {
+    "article_id": 28115946505107,
+    "title": "How to Change Engage/Kiosk Style Preferences",
+    "url": "https://support.optisigns.com/hc/en-us/articles/28115946505107-How-to-Change-Engage-Kiosk-Style-Preferences",
+    "updated_at": "2026-12-15T17:46:25Z",
+    "sha256": "6cc7bc4864813fe79c0ce913df8ef90085816091882c0b65553a44a0721dfa73",
+    "file": "articles/28115946505107-how-to-change-engage-kiosk-style-preferences.md"
+  },
+  {
+    "article_id": 28421615261971,
+    "title": "Roku Troubleshooting guide",
+    "url": "https://support.optisigns.com/hc/en-us/articles/28421615261971-Roku-Troubleshooting-guide",
+    "updated_at": "2026-12-14T18:23:22Z",
+    "sha256": "b89ccc09960b6831a56444a5f859e3a98cabda9245355e6e4cca4ce48ff7d130",
+    "file": "articles/28421615261971-roku-troubleshooting-guide.md"
+  },
+  {
+    "article_id": 29465595849235,
+    "title": "List of Supported Cities for Weather Wall City Themes",
+    "url": "https://support.optisigns.com/hc/en-us/articles/29465595849235-List-of-Supported-Cities-for-Weather-Wall-City-Themes",
+    "updated_at": "2026-12-11T17:03:14Z",
+    "sha256": "499d8995d403b94ad29ae129df7381e1207d14dba919558b3e5737cc6d61edf2",
+    "file": "articles/29465595849235-list-of-supported-cities-for-weather-wall-city-themes.md"
+  },
+  {
+    "article_id": 32129032857875,
+    "title": "Where to Buy OptiSigns Devices",
+    "url": "https://support.optisigns.com/hc/en-us/articles/32129032857875-Where-to-Buy-OptiSigns-Devices",
+    "updated_at": "2026-12-08T23:26:03Z",
+    "sha256": "97832e815027d778792b103806b2e6ccbfa013a4660a63d9afbed3a521b00a24",
+    "file": "articles/32129032857875-where-to-buy-optisigns-devices.md"
+  },
+  {
+    "article_id": 34087061669523,
+    "title": "Amazon Signage Devices: Signage Sticks and Signage Displays",
+    "url": "https://support.optisigns.com/hc/en-us/articles/34087061669523-Amazon-Signage-Devices-Signage-Sticks-and-Signage-Displays",
+    "updated_at": "2026-12-08T23:09:28Z",
+    "sha256": "3d072d81abf91f2a9a444983c9b235f4dd2a51a95bb9db3774d7787c444c1a0f",
+    "file": "articles/34087061669523-amazon-signage-devices-signage-sticks-and-signage-displays.md"
+  },
+  {
+    "article_id": 35577511423635,
+    "title": "OptiSigns Pro Player Advanced Features",
+    "url": "https://support.optisigns.com/hc/en-us/articles/35577511423635-OptiSigns-Pro-Player-Advanced-Features",
+    "updated_at": "2026-12-08T23:31:51Z",
+    "sha256": "0d8c56d28336ae998ca80a8728d6a84b5a4aece9461df697e6503639bb3ccf60",
+    "file": "articles/35577511423635-optisigns-pro-player-advanced-features.md"
+  },
+  {
+    "article_id": 35626165056787,
+    "title": "How to Contact OptiSigns Support",
+    "url": "https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support",
+    "updated_at": "2026-12-07T18:21:48Z",
+    "sha256": "70407dcb3487a165a1193c1bc5d141fe73f0d08179e7363f9e2c9d12a766d6b5",
+    "file": "articles/35626165056787-how-to-contact-optisigns-support.md"
+  },
+  {
+    "article_id": 38062664690195,
+    "title": "Tagging in OptiSigns",
+    "url": "https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns",
+    "updated_at": "2026-12-04T20:40:10Z",
+    "sha256": "57d39b8b71b0b992357d6980d41ebe15bb5088f6d7f73e3d88534e733f7fc535",
+    "file": "articles/38062664690195-tagging-in-optisigns.md"
+  },
+  {
+    "article_id": 40671590645651,
+    "title": "How to Play Licensed Background Music on Digital Signs with OptiSound",
+    "url": "https://support.optisigns.com/hc/en-us/articles/40671590645651-How-to-Play-Licensed-Background-Music-on-Digital-Signs-with-OptiSound",
+    "updated_at": "2026-12-15T16:13:56Z",
+    "sha256": "372ca9d16a3e25dd6b94d2f0e9beb073d8df1b89937774ae9bc4c1c76ddafa71",
+    "file": "articles/40671590645651-how-to-play-licensed-background-music-on-digital-signs-with-optisound.md"
+  },
+  {
+    "article_id": 42313875427859,
+    "title": "Brand Kit and Enforcing Brand Guidelines",
+    "url": "https://support.optisigns.com/hc/en-us/articles/42313875427859-Brand-Kit-and-Enforcing-Brand-Guidelines",
+    "updated_at": "2026-12-15T17:20:34Z",
+    "sha256": "829cebf82467b0b1f2b04fee496d738c935b43ff737a971709f3bcdd5482481d",
+    "file": "articles/42313875427859-brand-kit-and-enforcing-brand-guidelines.md"
+  },
+  {
+    "article_id": 42436941395475,
+    "title": "Widgets in Designer",
+    "url": "https://support.optisigns.com/hc/en-us/articles/42436941395475-Widgets-in-Designer",
+    "updated_at": "2026-12-07T20:01:44Z",
+    "sha256": "33fb71be73ab08a48f934785c0a4018ee35959cf3d333570be46d2bd181c3e82",
+    "file": "articles/42436941395475-widgets-in-designer.md"
+  },
+  {
+    "article_id": 54095075680275,
+    "title": "OptiDev Add-on - Free Trial and Pricing",
+    "url": "https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing",
+    "updated_at": "2026-12-15T17:56:15Z",
+    "sha256": "b2c1705c9d075c70c18a3f0bf19ab5b7089bbb454fd09de2aebc02f8a4eeb5d6",
+    "file": "articles/54095075680275-optidev-add-on-free-trial-and-pricing.md"
+  },
+  {
+    "article_id": 56987330525587,
+    "title": "Connect ChatGPT, Claude and Grok to OptiSigns Digital Signage with AI Connector",
+    "url": "https://support.optisigns.com/hc/en-us/articles/56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector",
+    "updated_at": "2026-12-15T17:56:17Z",
+    "sha256": "1b3b4ae750a895d35ce34d1eeb6013643c94a026578d06a1f68b7526bd278c49",
+    "file": "articles/56987330525587-connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md"
+  },
+  {
+    "article_id": 57688527779219,
+    "title": "AI Tools in OptiSigns: OptiBot, AI Designer, OptiDev and the AI Connector",
+    "url": "https://support.optisigns.com/hc/en-us/articles/57688527779219-AI-Tools-in-OptiSigns-OptiBot-AI-Designer-OptiDev-and-the-AI-Connector",
+    "updated_at": "2026-12-15T17:46:47Z",
+    "sha256": "ee2faa62caeefe2fd5b5256c017dfb262085acf9b909d94d90889e7408c0522d",
+    "file": "articles/57688527779219-ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md"
+  },
+  {
+    "article_id": 58092679349907,
+    "title": "How to Use the 25Live App",
+    "url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App",
+    "updated_at": "2026-12-09T18:21:27Z",
+    "sha256": "3cda038964df73ac9b2566d40dfa90de2a72f0a87749ccd505f3368b7e727566",
+    "file": "articles/58092679349907-how-to-use-the-25live-app.md"
+  },
+  {
+    "article_id": 58353855836307,
+    "title": "How to Use Trash to Restore Deleted Content",
+    "url": "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content",
+    "updated_at": "2026-12-11T18:06:45Z",
+    "sha256": "de684235a71871035715b8d9af135b54035f38a021d301b7ae7e7d752c32b6cd",
+    "file": "articles/58353855836307-how-to-use-trash-to-restore-deleted-content.md"
   }
 ]
