@@ -27,6 +27,6 @@ File Search uses 500 whitespace tokens per chunk with up to 50 overlap. The uplo
 
 **Daily log** · chưa deploy. The target schedule is 02:00 UTC (09:00 Vietnam). Use a single scheduler.
 
-**Assignment deviation** · In Google AI Studio Playground, Tools did not show a File Search store picker with Gemini 4 Hydrogen or Gemini 3.5 Flash-Lite. The API assistant defaults to `gemini-3.5-flash-lite` and uses the [verbatim system prompt](system_prompt.txt). Existing settings from the initial sample resolve to the new default. Screenshot pending. Capture a real `ask.py` answer and its cited article URL.
+**Assignment deviation** · In Google AI Studio Playground, Tools did not show a File Search store picker with Gemini 4 Hydrogen or Gemini 3.5 Flash-Lite. The API assistant defaults to `gemini-3.5-flash-lite` and uses the [verbatim system prompt](system_prompt.txt). Existing settings from the initial sample resolve to the new default.
 
 ![Assistant answering the YouTube question](docs/assistant-screenshot.png)
