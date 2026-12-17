@@ -1,0 +1,7 @@
+/.env
+/.venv/
+/assignment.pdf
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.log
