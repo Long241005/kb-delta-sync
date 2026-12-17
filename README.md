@@ -19,6 +19,8 @@ docker run --rm --env-file .env kb-delta-sync
 
 ## Synchronization
 
+The added, updated and skipped decisions live in `main.py`, and `upload.py` wraps the Gemini File Search API and runs the single-file smoke test.
+
 Every run compares Markdown SHA-256 against remote document metadata keyed by article ID. An edit is indexed and verified active before the previous version is deleted. An unavailable source article counts as failed and its remote copy is retained. An unpinned older article outside the top 60 is left untouched in the store, and an edit refreshes its `updated_at` so it can re-enter the top 60. The job logs added, updated, skipped and failed counts and exits nonzero on failure.
 
 File Search uses 500 whitespace tokens per chunk with up to 50 overlap. The upload and document APIs do not expose the embedded chunk count. The log estimates it by sliding a 500-word window in 450-word steps over the source Markdown before API preprocessing. [Google File Search API](https://aistudio.google.com/api-reference/file-search/file-search-stores/upload-to-file-search-store)
