@@ -26,11 +26,12 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FILE_SEARCH_STORE_NAME: ${{ secrets.FILE_SEARCH_STORE_NAME }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
         run: |
           set -o pipefail
           {
             docker build -t kb-delta-sync . &&
-            docker run --rm --env GEMINI_API_KEY --env FILE_SEARCH_STORE_NAME kb-delta-sync
+            docker run --rm --env GEMINI_API_KEY --env FILE_SEARCH_STORE_NAME --env GEMINI_MODEL kb-delta-sync
           } 2>&1 | tee daily-sync.log
       - name: Store sync log
         if: always()
