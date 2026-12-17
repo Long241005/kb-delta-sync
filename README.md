@@ -27,12 +27,10 @@ File Search uses 500 whitespace tokens per chunk with up to 50 overlap. The uplo
 
 The daily job is deployed on GitHub Actions with a **02:00 UTC (09:00 Vietnam)** cron and supports manual runs via `workflow_dispatch`. Scheduled runs require the repository variable `ENABLE_GITHUB_DAILY_SYNC=true`.
 
-[Successful GitHub Actions run](https://github.com/Long241005/kb-delta-sync/actions/runs/50076032229)
-
-```text
-scrape selected=30 scraped=30 failed=0
-sync added=0 updated=0 skipped=30 failed=0 uploaded=0
-```
+| Verification | Selected | Added | Skipped |
+| --- | ---: | ---: | ---: |
+| Local discovery run | 83 | 53 | 30 |
+| [GitHub Actions run](https://github.com/Long241005/kb-delta-sync/actions/runs/50081573118) | 83 | 0 | 83 |
 
 **Assignment deviation** · In Google AI Studio Playground, Tools did not show a File Search store picker with Gemini 4 Hydrogen or Gemini 3.5 Flash-Lite. The API assistant defaults to `gemini-3.5-flash-lite` and uses the [verbatim system prompt](system_prompt.txt). Existing settings from the initial sample resolve to the new default.
 
