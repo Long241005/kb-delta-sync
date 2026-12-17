@@ -21,6 +21,13 @@ MAX_CITATIONS = 3
 MAX_ATTEMPTS = 3
 
 
+def resolve_model(configured_model: str | None) -> str:
+    """Migrate the legacy default from existing local configuration."""
+    if not configured_model or configured_model == "gemini-3.8-flash":
+        return DEFAULT_MODEL
+    return configured_model
+
+
 def grounded_article_urls(contexts, documents, store: str) -> list[str]:
     """Resolve grounded document names or unique display names to stored URLs."""
     by_name = {}
@@ -117,7 +124,7 @@ def main() -> int:
     if not key or not store:
         parser.error("Set GEMINI_API_KEY and FILE_SEARCH_STORE_NAME locally in .env.")
 
-    model = os.getenv("GEMINI_MODEL") or DEFAULT_MODEL
+    model = resolve_model(os.getenv("GEMINI_MODEL"))
     with genai.Client(api_key=key, http_options=types.HttpOptions(
         timeout=90000, retry_options=types.HttpRetryOptions(attempts=1)
     )) as client:

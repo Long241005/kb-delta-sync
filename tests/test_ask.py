@@ -1,6 +1,6 @@
 from google.genai import types
 
-from ask import add_article_citations, grounded_article_urls
+from ask import DEFAULT_MODEL, add_article_citations, grounded_article_urls, resolve_model
 
 STORE = "fileSearchStores/test"
 BASE = "https://support.optisigns.com/hc/en-us/articles"
@@ -54,3 +54,11 @@ def test_keeps_existing_verified_citation_once_and_drops_unverified_line():
     assert add_article_citations(answer, [first, second]) == (
         f"Answer.\n\nArticle URL: {first}\n\nArticle URL: {second}"
     )
+
+
+def test_model_resolution_upgrades_only_the_legacy_default():
+    assert DEFAULT_MODEL == "gemini-3.5-flash-lite"
+    assert resolve_model(None) == DEFAULT_MODEL
+    assert resolve_model("") == DEFAULT_MODEL
+    assert resolve_model("gemini-3.8-flash") == DEFAULT_MODEL
+    assert resolve_model("gemini-4-hydrogen") == "gemini-4-hydrogen"
