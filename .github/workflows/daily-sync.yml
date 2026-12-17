@@ -1,0 +1,41 @@
+name: Daily knowledge base sync
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-kb-delta-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: ${{ github.event_name == 'workflow_dispatch' || vars.ENABLE_GITHUB_DAILY_SYNC == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Build and run
+        shell: bash
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FILE_SEARCH_STORE_NAME: ${{ secrets.FILE_SEARCH_STORE_NAME }}
+        run: |
+          set -o pipefail
+          {
+            docker build -t kb-delta-sync . &&
+            docker run --rm --env GEMINI_API_KEY --env FILE_SEARCH_STORE_NAME kb-delta-sync
+          } 2>&1 | tee daily-sync.log
+      - name: Store sync log
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: daily-sync-log
+          path: daily-sync.log
+          if-no-files-found: ignore

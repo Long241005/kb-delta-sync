@@ -1,0 +1,10 @@
+services:
+  - type: cron
+    name: kb-delta-sync
+    runtime: docker
+    schedule: "0 2 * * *"
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: FILE_SEARCH_STORE_NAME
+        sync: false
